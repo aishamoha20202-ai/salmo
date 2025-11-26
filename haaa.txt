@@ -12,5 +12,10 @@
     <p>Enhance your beauty with our premium products.</p>
     <a class="btn" href="#">Shop Now</a>
   </div>
+<ul>
+        <li>Qodobka 1</li>
+        <li>Qodobka 2</li>
+        <li>Qodobka 3</li>
 </body>
+
 </htm
